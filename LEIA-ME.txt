@@ -1,4 +1,4 @@
-﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 024)
+﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 026)
 ======================================================================
 
 O que precisa
@@ -21,6 +21,26 @@ Quick save (save state): SO NO MODO SOLO
 - Os arquivos ficam em  dados\states\<codigo da ROM>\slot-N.ssst
 - Dentro de uma sala de co-op o quick save fica desligado (atalhos e aba "States"). Para usar,
   saia da sala (aba Co-op > "Leave the room").
+
+NOVO no 026
+- Blocos de pedra rachada (os que se quebram com o Tackle): quando um jogador quebra um, ele
+  quebra tambem no jogo do outro, se estiver na mesma sala (com os pedacos e o som). Como no
+  jogo normal, o bloco volta quando se entra de novo na sala.
+- Plataformas moveis da Torre das Maquinas (a do Iron Golem): quem entra numa sala onde o outro
+  ja esta pega as plataformas na mesma posicao do outro; dai em diante andam juntas.
+
+NOVO no 025
+- Level up + troca de sala: quem passava por uma porta durante o efeito de LEVEL UP ficava sem
+  menu START e sem mapa (so voltava ao pegar uma carta). Agora voltam sozinhos na sala seguinte.
+- Morto que nao voltava no save: depois de um chefe, o dialogo (Hugh apos o Golem, Nathan apos o
+  Necromancer) tambem roda no jogo de quem esta morto, e ninguem apertava A ali. Ele voltava
+  com HP mas preso no dialogo, sem controle. Agora o texto avanca sozinho no jogo de quem esta
+  morto, e ele volta andando normalmente quando o outro salva.
+- F2 (so no co-op): se o jogador travar de algum jeito, F2 leva ele de volta ao ultimo ponto
+  valido (o ultimo lugar onde ficou parado no chao, fora de dialogo e de porta). Desligado
+  enquanto o jogador esta morto (quem traz de volta e o save do outro).
+- Quando um jogador cai, o outro recebe o aviso "<nome> caiu! Salve o jogo numa sala de save
+  para traze-lo de volta".
 
 NOVO no 024
 - Atualizacao automatica desligada. O CircleMoon original oferecia "atualizar" e trocava o
