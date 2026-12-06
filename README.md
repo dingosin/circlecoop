@@ -1,4 +1,4 @@
-# circlecoop
+# CircleMultiplayer
 Castlevania Circle of Moon Multiplayer
 Baixe os arquivos.
 Carregue a ROM legal, versão USA (Não incluída.)
