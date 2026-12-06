@@ -1,0 +1,3 @@
+Este arquivo faz o CircleMoon guardar TUDO na pasta "dados" ao lado dele
+(configuracoes, ROM escolhida, saves do jogo, sala do co-op).
+Cada prototipo comeca limpo. Nao apague este arquivo.
