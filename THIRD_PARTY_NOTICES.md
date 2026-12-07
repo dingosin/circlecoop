@@ -119,9 +119,17 @@ Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fo
 Licensed under the SIL Open Font License, Version 1.1. The full license text is in
 `assets/fonts/DMSans-OFL.txt` in the source and in the `licenses` folder of each download.
 
+## Cinzel font
+
+The title font (Cinzel Bold, a static instance cut from the variable font and trimmed to Latin
+characters), embedded in the program. Copyright 2020 The Cinzel Project Authors
+(https://github.com/NDISCOVER/Cinzel). Licensed under the SIL Open Font License, Version 1.1.
+The full license text is in `assets/fonts/Cinzel-OFL.txt` in the source and in the `licenses`
+folder of each download.
+
 ## Lucide icons
 
-A few interface icons (play, settings, log out and similar), embedded in the program as a
+A few interface icons (play, settings, log out, menu page icons and similar), embedded in the program as a
 small font. https://lucide.dev. Licensed under the ISC License; the full text is in
 `assets/fonts/Lucide-LICENSE.txt` in the source and in the `licenses` folder of each download.
 
