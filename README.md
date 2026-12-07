@@ -1,8 +1,13 @@
 # CircleMultiplayer
 
-Baixe os arquivos clicando em CODE e depois DOWNLOAD ZIP (Ultima opção)
-Carregue a ROM, versão USA (Não incluída.)
-Como utilizar o Multiplayer:
-Navegue no Launcher após carregar a ROM até o menu Co-op.
-Host cria a sala e passa o código ao seu amigo.
-Configure Nick e escolha uma paleta de cores pra diferenciar os jogadores.
+Download the files by clicking CODE and then DOWNLOAD ZIP (the last option).
+
+Load the USA version of the ROM (not included).
+
+How to use Multiplayer:
+
+After loading the ROM, navigate through the Launcher to the Co-op menu.
+
+The host creates a room and shares the room code with their friend.
+
+Set your Nickname and choose a color palette to make each player easier to distinguish.
