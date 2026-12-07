@@ -1,6 +1,6 @@
 # CircleMultiplayer
 
-Baixe os arquivos.
+Baixe os arquivos clicando em CODE e depois DOWNLOAD ZIP (Ultima opção)
 Carregue a ROM, versão USA (Não incluída.)
 Como utilizar o Multiplayer:
 Navegue no Launcher após carregar a ROM até o menu Co-op.
