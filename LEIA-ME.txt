@@ -10,6 +10,6 @@ Versão Final
 - O botao "Feedback" do launcher continua igual para quem usa: so mudou para onde as
   mensagens vao (agora um formulario do Google, que avisa por email a cada mensagem).
 - Continua indo apenas o que voce escreveu (nickname, assunto e mensagem).
-
+- Aperte F2 caso seu personagem fique preso ou travado. Caso aconteça, relate o bug pra que possamos arrumar!
 
 
