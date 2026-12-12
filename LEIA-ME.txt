@@ -1,4 +1,4 @@
-﻿Castlevania: Circle of the Moon - co-op online 
+﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 032)
 ======================================================================
 
 O que precisa
@@ -6,10 +6,304 @@ O que precisa
 - A sua propria ROM do jogo: "Castlevania - Circle of the Moon (USA)" (.gba).
   A ROM NAO vem neste pacote.
 
-Versão Final
+Configuracao limpa
+- Este prototipo guarda tudo na pasta "dados" que aparece ao lado do CircleMoon.exe
+  (configuracoes, ROM escolhida, saves do jogo, sala do co-op). Nada e
+  compartilhado com prototipos anteriores: escolha a ROM, abra a sala e faca os saves de novo.
+- Nao apague o arquivo portable.txt (e ele que liga isso).
+- Nada continua sozinho de onde parou: ao abrir, cada um carrega o proprio save na tela de
+  titulo (aparece na sala do save) ou comeca um jogo novo.
+
+NOVO no 032
+- Adramelech (o chefe depois do Iron Golem): as bolhas roxas que ele faz subir do chao
+  agora aparecem para os dois jogadores, nos mesmos lugares.
+- Monstros que ainda podem dar uma carta DSS para voce ficam com um brilho branco
+  fraco em volta. Monstros que nao dao carta, ou cuja carta voce ja tem, ficam sem
+  brilho. Cada jogador ve conforme as proprias cartas.
+- Pedras quebradas com o Tackle: quem entra na sala depois tambem encontra a pedra
+  quebrada (antes so valia se os dois estivessem na sala).
+- Caixotes empurrados com o Heavy Ring: ficam no mesmo lugar nos dois jogos, tambem
+  para quem chega na sala depois.
+
+NOVO no 031
 - O botao "Feedback" do launcher continua igual para quem usa: so mudou para onde as
   mensagens vao (agora um formulario do Google, que avisa por email a cada mensagem).
 - Continua indo apenas o que voce escreveu (nickname, assunto e mensagem).
-- Aperte F2 caso seu personagem fique preso ou travado. Caso aconteça, relate o bug pra que possamos arrumar!
+
+NOVO no 030
+- Botao "Feedback" no canto inferior esquerdo do launcher: abre uma janela para mandar
+  sugestoes, reportes de bug, elogios, problemas tecnicos ou duvidas direto para nos.
+  Preencha o nickname, escolha o assunto e escreva a mensagem (ate 2000 caracteres).
+- Precisa de internet so na hora de enviar. Vai apenas o que voce escreveu (nickname,
+  assunto e mensagem): nada do seu computador, da ROM ou dos saves.
+- Se o envio falhar, o texto continua na janela para tentar de novo. Fechar a janela
+  (X, Cancelar ou Esc) nao envia nada.
+- So o launcher mudou: o co-op e o jogo nao mudaram.
+
+NOVO no 029
+- As falas dos personagens agora podem ser em portugues ou espanhol: abertura, cenas com
+  Camilla, Dracula, Morris, Hugh e o Necromancer, avisos de itens e da Arena de Batalha.
+  Elas seguem o idioma escolhido no launcher; em "English" o jogo fica com o texto original.
+- Novo idioma: Espanol, no launcher, no menu F1 e nas falas do jogo (botao "Espanol" ao lado
+  de "English" e "Portugues", ou F1 > Jogo > Idioma).
+- O texto traduzido e as letras com acento sao colocados so na memoria enquanto o jogo roda.
+  O arquivo da ROM nao e alterado.
+- Os nomes de itens e cartas (Dash Boots, Double, DSS...) continuam em ingles, como nos menus
+  do jogo.
+
+NOVO no 028
+- Launcher e menu F1 em portugues ou ingles. Escolha no launcher (botoes "English" e
+  "Portugues" embaixo de Configuracoes / Sair) ou em F1 > Jogo > Idioma. Na primeira vez
+  o idioma segue o do Windows. (No 028 o jogo em si continuava em ingles.)
+- Os avisos do co-op dentro do jogo (aguardando o outro jogador, jogador caido, F2) tambem
+  seguem o idioma escolhido.
+- So menus: o co-op e o jogo nao mudaram.
+
+NOVO no 027
+- Launcher e menu F1 com visual novo: fundo noturno com a lua vermelha e o castelo, titulos
+  com fonte serifada, cartoes com moldura e o titulo numa aba, icones ao lado de cada pagina.
+- O nome no topo agora e "Circle of the Moon".
+- Removidas as abas "States" (quick save / save state) e "Debug". Os atalhos de quick save
+  (Page Up, Page Down, F6, F7, F9) nao fazem mais nada. Use os saves do proprio jogo.
+- So visual e menus: o co-op e o jogo nao mudaram. Nao precisa repetir os testes do 026.
+
+NOVO no 026
+- Blocos de pedra rachada (os que se quebram com o Tackle): quando um jogador quebra um, ele
+  quebra tambem no jogo do outro, se estiver na mesma sala (com os pedacos e o som). Como no
+  jogo normal, o bloco volta quando se entra de novo na sala.
+- Plataformas moveis da Torre das Maquinas (a do Iron Golem): quem entra numa sala onde o outro
+  ja esta pega as plataformas na mesma posicao do outro; dai em diante andam juntas.
+
+NOVO no 025
+- Level up + troca de sala: quem passava por uma porta durante o efeito de LEVEL UP ficava sem
+  menu START e sem mapa (so voltava ao pegar uma carta). Agora voltam sozinhos na sala seguinte.
+- Morto que nao voltava no save: depois de um chefe, o dialogo (Hugh apos o Golem, Nathan apos o
+  Necromancer) tambem roda no jogo de quem esta morto, e ninguem apertava A ali. Ele voltava
+  com HP mas preso no dialogo, sem controle. Agora o texto avanca sozinho no jogo de quem esta
+  morto, e ele volta andando normalmente quando o outro salva.
+- F2 (so no co-op): se o jogador travar de algum jeito, F2 leva ele de volta ao ultimo ponto
+  valido (o ultimo lugar onde ficou parado no chao, fora de dialogo e de porta). Desligado
+  enquanto o jogador esta morto (quem traz de volta e o save do outro).
+- Quando um jogador cai, o outro recebe o aviso "<nome> caiu! Salve o jogo numa sala de save
+  para traze-lo de volta".
+
+NOVO no 024
+- Atualizacao automatica desligada. O CircleMoon original oferecia "atualizar" e trocava o
+  CircleMoon.exe pela versao oficial, que nao tem co-op (a aba Co-op sumia). A aba "Updates"
+  e o aviso de nova versao nao aparecem mais.
+
+NOVO no 023
+- Dracula: a cena de entrada comeca na porta da sala dele. Quem estiver na sala da porta
+  enquanto o outro passa agora espera (Aguardando o outro jogador), ve o dialogo do Dracula
+  na tela e entra na sala junto quando a cena termina (antes via a cena de novo, sozinho).
+- Se os dois passarem pela porta juntos, cada um ve o dialogo no seu jogo, com controle (antes
+  um deles ficava sem controle e com duas caixas de texto).
+
+NOVO no 022
+- Chefes testados a partir dos saves feitos na porta de cada um (sem teleporte), em velocidade
+  normal, com golpes de verdade: Adramelech, Dragon Zombies, Death, Camilla, Hugh e Dracula.
+- Adramelech: a cena da porta agora leva os dois jogadores para dentro juntos (antes o outro
+  ficava para tras e via a cena de novo sozinho). O chefe nao nasce mais com menos HP no jogo
+  de quem estava esperando.
+- Dragon Zombies: antes cada jogo tinha os seus proprios zumbis. Agora sao os mesmos para os
+  dois (lugar, HP, mortes).
+- Hugh: entrando juntos, ninguem fica mais preso em "Aguardando" depois do dialogo; a cura
+  dele (quando esta com pouco HP) aparece nos dois jogos.
+- Co-op: o avanco rapido (Tab) fica desligado dentro de uma sala de co-op.
+- L3 e R3 (apertar os direcionais analogicos) nao fazem mais nada, em nenhum modo.
+
+NOVO no 021
+- O menu "Debug" voltou (F1 > "Debug"): teleporte, mapa completo, reliquias, cartas DSS,
+  itens, nivel maximo e vida/mana/coracoes infinitos.
+
+NOVO no 020
+- Chefes depois do Iron Golem testados com bots (Adramelech, Death, Camilla, Hugh, Dracula): o
+  chefe fica no mesmo lugar e com o mesmo HP para os dois, escolhe alvo entre os dois e morre
+  para os dois.
+- Death (e outros chefes com duas formas): ao derrotar a primeira forma o jogo do outro jogador
+  travava (tela branca). Corrigido: cada jogo faz a sua transformacao para a segunda forma.
+- Camilla: ao morrer, a cena que vem depois travava o jogo de quem estava esperando. Agora as
+  cenas que vem depois da morte de um chefe aparecem para os dois, cada um no seu ritmo.
+- Hugh: o dialogo dele agora segura o outro jogador (Aguardando o outro jogador) e mostra o texto,
+  como nos outros chefes.
+- Dracula: quem entra depois na sala do trono ve o dialogo sozinho, no seu ritmo (a cena comeca
+  ao passar pela porta). A luta fica igual para os dois.
+- Unicorn + Uranus: a luz branca (a coluna que cresce ate cobrir a tela) agora aparece para o
+  outro jogador.
+- Dragon Zombies: nao consegui testar com bots (nao aparecem com o save de teste). Me avisem
+  como se comportam.
+- Os DOIS precisam do 020.
+
+Do 019
+- Cor do personagem: na aba F1 > "Co-op", em "Your color", escolha uma das 8 cores para a
+  roupa do Nathan (Original, Crimson, Forest, Azure, Gold, Teal, Shadow, Ivory). Pele e cabelo
+  continuam iguais. A cor vale enquanto voce esta numa sala de co-op, e o outro jogador ve o seu
+  Nathan nessa cor. Da para trocar a qualquer momento, ate no meio da partida (F1 numa sala de
+  save). Ao sair da sala o Nathan volta para a cor original.
+- Escolham cores diferentes para se distinguirem.
+- Removidos os menus "Debug" e "Cheats" (vida/mana/coracoes infinitos, teleporte, itens etc.).
+- Quick save desligado no co-op (veja acima).
+
+Do 018
+- Inimigos que ja tinham morrido antes de voce entrar na sala (o outro jogador matou) agora
+  somem direto: sem animacao de morte, sem chamas, sem a caixa com o nome do inimigo e sem o
+  som. Continuam sem dar item e sem dar EXP. Inimigo morto com os dois na sala continua igual
+  (animacao, item e EXP para os dois).
+
+Do 017
+- Mars + Griffin carregado ao maximo: a espadada (o Nathan vira a espada) aparece para o outro
+  jogador. Antes o personagem sumia para ele durante o golpe.
+- Trocar as cartas DSS no menu START com uma combinacao ligada agora desliga a combinacao antiga,
+  como no jogo normal. Antes ela continuava ligada com as cartas novas (suspeita do travamento na
+  luta do Necromancer; veja abaixo).
+- Inimigos que ja tinham morrido antes de voce entrar na sala (o outro jogador matou) morrem de
+  novo para ficar igual, mas agora SEM dar item e SEM dar EXP. Inimigo morto com os dois na sala
+  continua dando EXP para os dois.
+
+Travamento na luta do Necromancer (relato do 016): nao consegui reproduzir o travamento
+exato. Se acontecer de novo, anote quais cartas estavam ligadas e quais voce escolheu, e se
+apareceu algum texto na tela.
+
+Do 016
+- Se a conexao com o outro jogador cair (internet, jogo travado) enquanto voce espera como
+  espectador, depois de 10 segundos voce volta sozinho na sua ultima sala de save.
+
+Do 015
+- Tela preta ao entrar em sala (Flame Armor e outras) corrigida: o co-op mexia no jogo no
+  instante em que a sala ainda estava carregando.
+- Caveira (Pluto + Black Dog) e urso (a mesma carta com o Bear Ring): o jogador nao some mais
+  para o outro.
+- Inimigo congelado ou petrificado por um jogador serve de plataforma para os dois.
+- Ligar uma carta DSS e subir de nivel nao paralisam mais o mundo nem o jogador (no co-op).
+- Subir de nivel aparece para o amigo: "LEVEL UP!" em cima do personagem e um aviso na tela,
+  mesmo se ele estiver em outra sala.
+- O som do golpe que mata um inimigo toca para o outro jogador na mesma sala.
+- O nome de cada jogador aparece em cima do personagem. O nome e o campo "Your name" da aba
+  Co-op (sem preencher, aparece P1 e P2).
+- Correcao do que estava escrito antes: quando um inimigo morre, os DOIS jogadores ganham o EXP.
+- Morrer nao e mais o fim enquanto o outro estiver vivo: quem morre vira espectador (sem
+  controle, invisivel) e acompanha a camera do outro, tambem de sala em sala. Volta com o HP
+  cheio, ao lado do ponto de save, quando o outro SALVA numa sala de save (EXP, itens e cartas
+  ficam). Os dois mortos: Game Over para os dois. O outro sai do jogo: volta sozinho na sua
+  ultima sala de save. Quem volta precisa salvar por conta propria.
+- Quem carrega um save no meio da sessao recebe de novo o progresso do grupo (chefes, reliquias,
+  Max Ups, paredes, mapa).
+- Inimigo que ficava andando parado no mesmo lugar nos dois jogos, corrigido.
+- Quando o host fecha o jogo, o outro e avisado na hora (antes continuava "conectado").
+- Os DOIS precisam do 015.
+
+Do 014: cartas DSS no co-op
+- Os efeitos visuais das cartas do outro jogador aparecem na sua tela: chicote de fogo / gelo /
+  raio, armas do Mars, escudos girando do Jupiter, familiares do Saturn e do Diana, auras e
+  imagens do Venus e do Pluto, explosivos do Apollo e as invocacoes do Uranus (o monstro e a
+  tela piscando na cor da invocacao). As armas secundarias (machado, cruz, agua benta...) do
+  outro tambem aparecem agora.
+- Inimigo congelado (Serpent) ou virado pedra (Cockatrice) por um jogador fica congelado / pedra
+  na tela do outro tambem, e para de andar nos dois jogos.
+- Cartas que so aumentam atributos, curam ou dao invencibilidade (Neptune, a maioria das Venus)
+  nao tem nada para sincronizar.
+- Apollo e Uranus se usam com o DSS ligado e a sequencia baixo, frente, cima + ataque (Uranus
+  gasta de 80 a 200 MP).
+- Testado: as 100 combinacoes, uma por uma (74 tem efeito visual e todas aparecem no outro
+  jogador), e o congelamento pela rede com dois jogos.
+
+Do 013
+- Cenas e dialogos (conversa antes do chefe, encontros): quem dispara a cena primeiro ve a cena
+  normalmente. O outro jogador, se estiver na mesma sala ou entrar depois, fica PARADO com a
+  janela "Aguardando o outro jogador" (e ve o texto do dialogo por cima), ate a cena acabar.
+  Ninguem bate no chefe enquanto ele fala. Quando a cena acaba a luta comeca para os dois.
+  A abertura e o final do jogo continuam iguais para todos.
+- Menu F1 / Esc: agora so abre nas SALAS DE SAVE durante o jogo (na tela de titulo e no
+  launcher continua livre). Fora delas aparece um aviso.
+- Corrigido o menu F1 / Esc "mexendo sozinho": os botoes apertados durante o jogo ficavam
+  guardados e o menu repetia todos eles ao abrir (e o teclado ficava preso atras). Agora o menu
+  abre limpo.
+- Iron Golem testado com o save de voces (sala antes dele): mesmo, no mesmo lugar e trocando de
+  alvo entre os jogadores, igual ao Cerberus.
+
+Do 010
+- Inimigos comuns com a mesma sincronizacao dos chefes: o estado inteiro (animacao, ataque,
+  pose) vem do jogo de quem controla o inimigo. Corrige o morcego voando com o sprite de
+  pendurado no teto. Projeteis e inimigos que surgem pelos cantos (Medusa, Gremlin, zumbis
+  saindo do chao) continuam como antes.
+- Mumias dos sarcofagos agora sao sincronizadas: se um mata, morre para os dois (o sarcofago
+  pode soltar outra depois, como no jogo).
+- O som do outro jogador: chicotada, pulo, aterrissagem e a voz do Nathan dele agora tocam no
+  seu jogo quando estao na mesma sala.
+- O chicote do outro jogador nao some mais quando muda de cor (por exemplo com carta DSS).
+Desde o 009: correcoes nos menus
+- Menu (START) e mapa (SELECT) do co-op: apertar START (ou SELECT, ou B) para fechar agora
+  so fecha. Antes, segurar o botao um pouquinho abria o menu original do jogo por cima, que
+  pausa tudo. No co-op, durante o jogo, o menu original nao abre mais.
+- Menu do F1 / ESC: o que estiver apertado no controle ou no teclado na hora de abrir
+  (andando, atacando) e ignorado ate soltar. Antes o menu "andava sozinho".
+Chefes sincronizados e escolhendo alvo (desde o 008)
+- O chefe agora e o MESMO para os dois: a posicao, as partes (cabecas etc.) e o que ele esta
+  fazendo vem do jogo de quem entrou primeiro na sala (se entraram juntos, o host).
+- A cada novo ataque o chefe sorteia quem ele vai perseguir: o host ou o cliente. Os dois veem
+  o mesmo. Quem nao e o alvo pode chegar por tras e bater.
+- Testado com os quick saves de voces no Cerberus e no Necromancer (no Necromancer as magias
+  e invocacoes vao para o lado de quem foi sorteado). Os outros chefes usam o mesmo sistema,
+  mas ainda nao foram testados de verdade: me avisem como se comportam.
+
+O amigo aparece no mapa (SELECT) (desde o 008)
+- Um losango amarelo piscando marca onde o amigo esta, mesmo em outra sala. Ele aparece
+  meio segundo depois de abrir o mapa e acompanha quando o amigo muda de sala.
+
+Menu (START) e mapa (SELECT) em tempo real no co-op (desde o 007)
+- Abrir o menu ou o mapa NAO pausa mais o jogo: o Nathan fica parado onde esta, o amigo
+  continua vendo ele, e os monstros continuam andando e podem bater nele.
+- O menu aparece por cima do jogo (da para ver o jogo um pouco por tras).
+- Se o Nathan levar dano, o menu fecha na hora para ele fugir ou se defender
+  (aparece "Hit! Menu closed"). O que voce ja tinha mudado no menu fica valendo.
+- Tudo o que se faz no menu vale (equipamento, cartas DSS, itens, configuracao de botoes).
+- Jogando sozinho (sem co-op) o menu continua pausando, como no jogo original.
+
+Max Up compartilhado
+- HP Max Up, MP Max Up e Heart Max Up valem para OS DOIS: quem pega ganha +10 HP / +10 MP /
+  +6 Hearts maximo, e o outro ganha o mesmo, mesmo estando em outra sala.
+- O item some para os dois e nao pode ser pego de novo (nem voltando na sala).
+
+Primeira vez
+1. Extraia o zip numa pasta e abra o CircleMoon.exe.
+   - O Windows pode mostrar "O Windows protegeu o computador" (o programa nao e
+     assinado): clique em "Mais informacoes" e depois em "Executar assim mesmo".
+2. Escolha o arquivo da sua ROM quando o programa pedir.
+3. Quando o Firewall do Windows perguntar, clique em PERMITIR acesso.
+   Sem isso a conexao direta nao funciona (ainda funciona, porem mais lenta).
+
+Jogar junto
+- Quem vai hospedar (jogador 1):
+  1. Entre no jogo e carregue o seu save.
+  2. Aperte F1 (ou Esc), abra a aba "Co-op" e clique em "Host a room".
+  3. Clique em "Copy" e mande o codigo da sala (ex.: ABCDE-FGHJK) para o amigo.
+- Quem vai entrar (jogador 2):
+  1. Entre no jogo e carregue o seu save.
+  2. F1 (ou Esc) > aba "Co-op" > cole o codigo > "Join".
+- Feche o menu (F1/Esc) e joguem. Nao precisa abrir porta no roteador.
+- Cada um joga livre: podem explorar o castelo separados, em salas diferentes.
+- Cada um ve o outro quando estao na mesma sala (inclusive na sala do save).
+- Os DOIS precisam usar esta versao (versoes diferentes nao se enxergam).
+
+Jogo novo
+- A abertura e pulada sozinha (roda acelerada e sem som por uns 10 a 15 segundos).
+  Para assistir, desligue em F1 > Game > "Skip the opening".
+
+O que e compartilhado
+- Mapa explorado, chefes derrotados, paredes, interruptores, reliquias e os Max Up.
+- Salas: quem chega primeiro numa sala define como ela esta; quem chega depois encontra os
+  inimigos como o outro esta vendo. A sala so reseta quando OS DOIS saem dela.
+- Inimigos: o dano de um vale para o outro; os dois ganham o EXP quando ele morre.
+- Inimigos e chefes tem 1,5x de HP no co-op.
+- HP atual, itens, cartas DSS e nivel continuam de cada um, no proprio save.
+
+Para o teste, anotem e me mandem
+- O modo de conexao do canto inferior direito (ex.: "Direct P2P 35 ms", "Relay").
+- O chefe: se esta no mesmo lugar nas duas telas, se troca de alvo entre voces, se atravessa parede.
+- O marcador do amigo no mapa: se aparece no lugar certo.
+- O menu/mapa em tempo real: se fechou ao levar dano, se o que mudou no menu ficou valendo.
+- Qualquer coisa estranha, com print se der.
+- Dica: facam um backup da pasta de saves antes (F1 > Game > "Show save folder").
+
 
 
