@@ -1,4 +1,4 @@
-﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 032)
+﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 033)
 ======================================================================
 
 O que precisa
@@ -13,6 +13,21 @@ Configuracao limpa
 - Nao apague o arquivo portable.txt (e ele que liga isso).
 - Nada continua sozinho de onde parou: ao abrir, cada um carrega o proprio save na tela de
   titulo (aparece na sala do save) ou comeca um jogo novo.
+
+NOVO no 033
+- Pegar uma carta (ou outro item com aviso "obtido") nao trava mais o jogo: o personagem
+  continua andando, sem ficar invencivel, e o aviso some sozinho depois de uns segundos,
+  como se o botao de acao tivesse sido apertado. Vale tambem para quem esta caido
+  esperando ser revivido (antes o jogo dele travava nessa tela).
+- Quando um jogador bate num monstro, o monstro nao fica mais invencivel por um tempo
+  para o outro jogador: os dois podem bater no ritmo normal.
+- Monstros e chefes agora tem 1,8x o HP original do jogo (antes era 1,5x).
+- Envenenado, tomar dano nao fecha mais o menu: da para usar a cura. Sem veneno, o dano
+  continua fechando o menu como antes.
+- Man-Eater: o caule e a cabeca ficam iguais nos dois jogos, e ela vai atras do jogador
+  mais perto (antes cada jogo mirava so o proprio jogador).
+- Killer Bee: tambem vai atras do jogador mais perto, igual nos dois jogos.
+- Dragon Zombies: as cabecas e os pescocos ficam bem mais parecidos nos dois jogos.
 
 NOVO no 032
 - Adramelech (o chefe depois do Iron Golem): as bolhas roxas que ele faz subir do chao
