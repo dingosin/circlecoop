@@ -1,4 +1,4 @@
-﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 033)
+﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 034)
 ======================================================================
 
 O que precisa
@@ -13,6 +13,18 @@ Configuracao limpa
 - Nao apague o arquivo portable.txt (e ele que liga isso).
 - Nada continua sozinho de onde parou: ao abrir, cada um carrega o proprio save na tela de
   titulo (aparece na sala do save) ou comeca um jogo novo.
+
+NOVO no 034
+- O golpe do outro jogador volta a mostrar o efeito no monstro (ele pisca e reage) e o
+  som da chicotada, nos dois jogos. Continua sem deixar o monstro invencivel: voce
+  pode bater nele enquanto ele ainda pisca do golpe do outro.
+- Golem: se ele cair, cai nos dois jogos e se arrasta igual para os dois (antes, com os
+  dois batendo, so um dos jogos via a queda e o outro via uma animacao toda errada).
+  Vale tambem para o Iron Golem e outros monstros que estavam fora de sincronia.
+- Alavancas no caminho da Camilla: quando um jogador bate na alavanca, os dois ficam
+  parados enquanto a plataforma desce (ou sobe), e ela fica na posicao certa (antes ela
+  voltava sozinha e prendia os jogadores). Quem ficar embaixo e encostar na plataforma
+  volta para o ultimo lugar livre onde estava.
 
 NOVO no 033
 - Pegar uma carta (ou outro item com aviso "obtido") nao trava mais o jogo: o personagem
