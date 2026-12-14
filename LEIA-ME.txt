@@ -1,4 +1,4 @@
-﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 034)
+﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 035)
 ======================================================================
 
 O que precisa
@@ -13,6 +13,20 @@ Configuracao limpa
 - Nao apague o arquivo portable.txt (e ele que liga isso).
 - Nada continua sozinho de onde parou: ao abrir, cada um carrega o proprio save na tela de
   titulo (aparece na sala do save) ou comeca um jogo novo.
+
+NOVO no 035
+- Camilla: as bolas roxas dela agora seguem as do outro jogo (aparecem nos mesmos lugares
+  para os dois), e a cena de entrada dela nao trava mais o jogo de quem chega depois.
+- Evil Hand (a mao que agarra): quando ela agarra um jogador, o peso so fica nesse
+  jogador. Antes o outro jogador tambem ficava lento/pesado e podia continuar assim
+  mesmo depois que a mao morria.
+- Battle Arena: os monstros das ondas agora sao os mesmos e ficam nos mesmos lugares
+  para os dois jogadores. (Quem entrar numa sala da arena depois do outro, ou sair e
+  voltar, comeca a onda do inicio.)
+- Chefes com dialogo (Hugh, Camilla e outros): se um jogador entra na sala depois que a
+  conversa do outro ja terminou (ou sai e volta pela porta), a conversa passa rapido no
+  jogo dele e o controle volta em uns 2 segundos. Antes ele ficava parado durante a
+  conversa inteira enquanto o outro ja estava lutando.
 
 NOVO no 034
 - O golpe do outro jogador volta a mostrar o efeito no monstro (ele pisca e reage) e o
