@@ -1,4 +1,4 @@
-﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 035)
+﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 037)
 ======================================================================
 
 O que precisa
@@ -13,6 +13,23 @@ Configuracao limpa
 - Nao apague o arquivo portable.txt (e ele que liga isso).
 - Nada continua sozinho de onde parou: ao abrir, cada um carrega o proprio save na tela de
   titulo (aparece na sala do save) ou comeca um jogo novo.
+
+NOVO no 037
+- Dracula: depois que a primeira forma dele cai, o dialogo nao trava mais o jogo de quem
+  esta mais atrasado. Antes, quando um jogador passava o dialogo mais rapido, o outro
+  ficava parado, sem texto e sem controle, com o Dracula ajoelhado na tela.
+- Quem morre na segunda forma do Dracula fica assistindo o outro normalmente. Antes o
+  jogo de quem estava caido ficava indo e voltando pela luz sem parar.
+
+NOVO no 036
+- Atalho de cura: segurando BAIXO e apertando R, se o personagem estiver envenenado ele
+  usa um Antidote da bolsa, e se estiver amaldicoado usa um Cure Curse. A cura e a mesma
+  do item no menu, e aparece quantos sobraram. Nesse aperto o R nao liga/desliga o DSS.
+  Sem o item (ou sem status ruim) o R funciona normal. Vale no co-op e jogando sozinho.
+- Cure Curse e Antidote usados pelo menu do co-op (START) agora curam de verdade. Antes o
+  item era gasto mas o personagem continuava amaldicoado/envenenado ao fechar o menu.
+- Fallen Angel: as argolas dela nao somem mais em um dos jogos; os dois jogadores veem
+  sempre as mesmas argolas, girando e sendo jogadas juntas.
 
 NOVO no 035
 - Camilla: as bolas roxas dela agora seguem as do outro jogo (aparecem nos mesmos lugares
