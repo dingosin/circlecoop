@@ -1,4 +1,4 @@
-﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 037)
+﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 038)
 ======================================================================
 
 O que precisa
@@ -13,6 +13,12 @@ Configuracao limpa
 - Nao apague o arquivo portable.txt (e ele que liga isso).
 - Nada continua sozinho de onde parou: ao abrir, cada um carrega o proprio save na tela de
   titulo (aparece na sala do save) ou comeca um jogo novo.
+
+NOVO no 038
+- Arena de Batalha: quem passa pela porta depois do outro jogador nao fica mais preso
+  colado na porta, sem conseguir andar.
+- Baixo + R e o menu: depois de curar veneno ou curse, o Nathan volta na hora a cor
+  normal. Antes ele ficava roxo um tempo, mesmo ja curado.
 
 NOVO no 037
 - Dracula: depois que a primeira forma dele cai, o dialogo nao trava mais o jogo de quem
