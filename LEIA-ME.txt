@@ -1,4 +1,4 @@
-﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 038)
+﻿Castlevania: Circle of the Moon - co-op online (PROTOTIPO DE TESTE 039)
 ======================================================================
 
 O que precisa
@@ -13,6 +13,13 @@ Configuracao limpa
 - Nao apague o arquivo portable.txt (e ele que liga isso).
 - Nada continua sozinho de onde parou: ao abrir, cada um carrega o proprio save na tela de
   titulo (aparece na sala do save) ou comeca um jogo novo.
+
+NOVO no 039
+- F3 (durante o jogo em co-op) liga ou desliga o ping no canto superior direito da tela.
+  Para cada jogador aparece a ultima medida (o primeiro numero, que mostra a oscilacao),
+  a media, a variacao (+-) e a perda de pacotes, quando houver. A cor segue a ultima
+  medida: verde abaixo de 80 ms, amarelo ate 160 ms, vermelho acima disso ou quando a
+  conexao esta instavel ou reconectando. O valor e atualizado a cada meio segundo.
 
 NOVO no 038
 - Arena de Batalha: quem passa pela porta depois do outro jogador nao fica mais preso
